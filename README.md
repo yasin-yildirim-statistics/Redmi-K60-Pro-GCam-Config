@@ -1,19 +1,21 @@
-# Redmi K60 Pro (`socrates`) — Google Camera (AGC 9.2) Max Quality Config
+# Redmi K60 Pro (`socrates`) — Google Camera (BSG MGC 9.6) Max Quality Config
 
-Custom **BigKaka AGC 9.2 (`AGC9.2.14_V14.0`)** configuration tuned specifically for the **Redmi K60 Pro (`socrates` / Snapdragon 8 Gen 2 / Sony IMX800)** on Android 17 AOSP ROMs (LineageOS 24, crDroid 17, etc.).
+Custom **BSG `MGC_9.6.080_V54`** configuration tuned and live-verified on the **Redmi K60 Pro (`socrates` / Snapdragon 8 Gen 2 / Sony IMX800)** running Android 17 AOSP ROMs (LineageOS 24, crDroid 17, etc.).
 
 ## Verified Camera2 Hardware Mapping (`socrates`)
 - **Main (1x — ID `0`):** Sony IMX800 (`f/1.88`, `5.59mm`, `4096x3072`)
 - **Ultrawide (0.6x — ID `2`):** OmniVision OV08D10 (`f/2.20`, `1.65mm`, `3264x2448`)
 - **Front (ID `1`):** OmniVision OV16A1Q (`f/2.45`, `3.27mm`, `2304x1728`)
 
-## Key Tuning Highlights (`socrates_AGC9.2_MaxQuality.agc`)
-- **HDR+ Enhanced (24 frames Sabre merge)** on IMX800 for maximum dynamic range and natural detail
-- **Display P3** wide color gamut + **JPEG Quality 98**
-- **Natural LibPatcher** curve: crisp detail without Xiaomi's oversharpening, clean low-light shadows
-- **IMX800 AWB & Noise Model** enabled
+## Key Tuning Highlights (`configs/socrates_BSG_MGC9.6_MaxQuality.xml`)
+- **BSG MGC 9.6 (`MGC_9.6.080_V54`)** — rock-solid on Android 16/17 (fixes Android 17 UI/config crashes seen on older AGC 9.2 builds)
+- **HDR+ Enhanced (`on`)** + **100% JPEG quality** (`jpg_scaling_key=100`)
+- **Clean Lens Whitelist (`0,1,2`)** — enables Main IMX800, 0.6x Ultrawide, and Front while hiding the unused 2MP macro sensor
+- **4K 60fps (`RES_2160P` / `FPS_60`)** + **Audio Zoom** enabled
+- **RAW+JPEG toggle** unlocked in the top bar
+- **Selfie Mirror** enabled
 
 ## Installation
-1. Download & install **BigKaka `AGC9.2.14_V14.0_snap.apk`** from [Celso Azevedo](https://www.celsoazevedo.com/files/android/google-camera/dev-BigKaka/f/dl80/).
-2. Copy `configs/socrates_AGC9.2_MaxQuality.agc` to `/sdcard/Download/AGC.9.2/configs/`.
-3. Open AGC 9.2 → grant permissions → tap the top-right profile icon → **Load Configs** → select `socrates_AGC9.2_MaxQuality.agc` → **Load**.
+1. Download & install **BSG `MGC_9.6.080_V54_snap.apk`** from [Celso Azevedo](https://www.celsoazevedo.com/files/android/google-camera/dev-bsg/f/dl419/).
+2. Copy `configs/socrates_BSG_MGC9.6_MaxQuality.xml` to `/sdcard/Download/MGC.9.6.080_Configs/`.
+3. Open BSG MGC 9.6 → Settings → **Configs** → **Load** → select `socrates_BSG_MGC9.6_MaxQuality.xml`.
