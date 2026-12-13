@@ -19,3 +19,7 @@ Custom **BSG `MGC_9.6.080_V54`** configuration tuned and live-verified on the **
 1. Download & install **BSG `MGC_9.6.080_V54_snap.apk`** from [Celso Azevedo](https://www.celsoazevedo.com/files/android/google-camera/dev-bsg/f/dl419/).
 2. Copy `configs/socrates_BSG_MGC9.6_MaxQuality.xml` to `/sdcard/Download/MGC.9.6.080_Configs/`.
 3. Open BSG MGC 9.6 → Settings → **Configs** → **Load** → select `socrates_BSG_MGC9.6_MaxQuality.xml`.
+
+## Related Redmi K60 Pro (`socrates`) Projects
+- **HyperOS 3 Camera Port (Android 17 AOSP):** [Redmi-K60-Pro-Hyperos-Camera](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera)
+- **HyperOS Gallery (De-Googled) + MiMediaEditor (A17 Fix) + Camera-Safe MiuiCore:** [Redmi-K60-Pro-HyperOS-Gallery](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-HyperOS-Gallery)
